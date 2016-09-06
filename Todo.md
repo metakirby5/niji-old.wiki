@@ -1,0 +1,1 @@
+- Store images and [DB backups](https://thomassileo.name/blog/2013/03/21/backing-up-mongodb-to-amazon-glacier-slash-s3-with-python-using-sh-and-bakthat/) on AWS S3 (free!)
