@@ -1,1 +1,2 @@
 - Store images and [DB backups](https://thomassileo.name/blog/2013/03/21/backing-up-mongodb-to-amazon-glacier-slash-s3-with-python-using-sh-and-bakthat/) on AWS S3 (free!)
+- Stick this on production with [PM2](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04)
